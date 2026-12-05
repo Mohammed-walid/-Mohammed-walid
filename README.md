@@ -26,6 +26,7 @@ I'm continuously strengthening my programming and engineering foundations while 
 
 ### 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mohammed-walid&show_icons=true&hide_border=true&theme=transparent)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mohammed-walid&layout=compact&hide_border=true&theme=transparent)
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Mohammed-walid&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohammed-walid&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+</p>
