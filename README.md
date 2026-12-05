@@ -62,10 +62,3 @@ Programming Languages
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
   <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven" />
-</p>Computer & Communication Engineering
-<p>
-  <img src="https://img.shields.io/badge/VHDL-6A5ACD?style=for-the-badge" alt="VHDL" />
-  <img src="https://img.shields.io/badge/Verilog-6A5ACD?style=for-the-badge" alt="Verilog" />
-  <img src="https://img.shields.io/badge/Digital%20Signal%20Processing-008080?style=for-the-badge" alt="Digital Signal Processing" />
-  <img src="https://img.shields.io/badge/Microprocessors-555555?style=for-the-badge" alt="Microprocessors" />
-</p>
