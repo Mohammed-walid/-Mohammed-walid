@@ -10,11 +10,10 @@ I'm continuously strengthening my programming and engineering foundations while 
 
 ---
 
-### 👨‍💻 About Me
--  Interested in Machine Learning, Deep Learning, and Generative AI.
+###  About Me
 -  Particularly interested in Large Language Models and neural network architectures.
 
-### 📜 Certifications
+###  Certifications
 
 | **Artificial Intelligence Essentials V2**<br>[![Verify Credential](https://img.shields.io/badge/IBM-Verify_Credential-052125?style=flat-square&logo=ibm)](https://www.credly.com/badges/ee6d05d5-7308-4b1f-beb4-6a5e10ecfca3/public_url) | **Generative AI Essentials**<br>[![Verify Credential](https://img.shields.io/badge/IBM-Verify_Credential-052125?style=flat-square&logo=ibm)](https://www.credly.com/badges/1f189140-968d-458e-a193-863216f08d07/public_url) |
 | :--- | :--- |
